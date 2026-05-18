@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-05-18T18:57:09.748545+00:00",
+  "packages": [
+    {
+      "package": "librechat-api",
+      "api_versions": 317,
+      "html_versions": 317,
+      "matched": 317,
+      "total_downloads": 146394
+    },
+    {
+      "package": "librechat-dev-api",
+      "api_versions": 6153,
+      "html_versions": 6153,
+      "matched": 6153,
+      "total_downloads": 1242960
+    },
+    {
+      "package": "librechat",
+      "api_versions": 316,
+      "html_versions": 316,
+      "matched": 316,
+      "total_downloads": 3161549
+    },
+    {
+      "package": "librechat-dev",
+      "api_versions": 6148,
+      "html_versions": 6148,
+      "matched": 6148,
+      "total_downloads": 29639728
+    }
+  ]
+}

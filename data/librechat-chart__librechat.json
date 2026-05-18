@@ -1,0 +1,174 @@
+[
+  {
+    "package": "librechat-chart/librechat",
+    "version_id": 862455214,
+    "name": "sha256:6618e6a27660c8010ae3308824a0ddd616442fd5c41df9e007f7f4441fb014bd",
+    "tags": [
+      "2.0.3"
+    ],
+    "created_at": "2026-05-13T15:47:42Z",
+    "updated_at": "2026-05-13T15:47:42Z",
+    "downloads": 1840
+  },
+  {
+    "package": "librechat-chart/librechat",
+    "version_id": 749105924,
+    "name": "sha256:551a0d993ee3ee337393a886b9bf3d1869476d5bf9fe98579ab918d5c5b94ac3",
+    "tags": [
+      "2.0.2"
+    ],
+    "created_at": "2026-03-20T23:57:53Z",
+    "updated_at": "2026-03-20T23:57:53Z",
+    "downloads": 29050
+  },
+  {
+    "package": "librechat-chart/librechat",
+    "version_id": 742099256,
+    "name": "sha256:2c433a7762c5d3b72967886f88f25f6c8da11d92565757f32432c9f026161160",
+    "tags": [
+      "2.0.1"
+    ],
+    "created_at": "2026-03-17T20:17:52Z",
+    "updated_at": "2026-03-17T20:17:52Z",
+    "downloads": 2594
+  },
+  {
+    "package": "librechat-chart/librechat",
+    "version_id": 726310135,
+    "name": "sha256:ea24fc173bb3ea55176d622642ccdceba671662c2df12846428fa6cfc1af296f",
+    "tags": [
+      "2.0.0"
+    ],
+    "created_at": "2026-03-09T19:22:18Z",
+    "updated_at": "2026-03-09T19:22:18Z",
+    "downloads": 4665
+  },
+  {
+    "package": "librechat-chart/librechat",
+    "version_id": 717742112,
+    "name": "sha256:6064f373969ac089be439618baf302ff5bff1ab3f385f88658423a582a35f036",
+    "tags": [
+      "1.9.9"
+    ],
+    "created_at": "2026-03-04T17:50:50Z",
+    "updated_at": "2026-03-04T17:50:50Z",
+    "downloads": 4379
+  },
+  {
+    "package": "librechat-chart/librechat",
+    "version_id": 694172195,
+    "name": "sha256:7aca14a34da5161ba9d231099408bdafd492861945f7b0cab0a74a0fdeb2578c",
+    "tags": [
+      "1.9.8"
+    ],
+    "created_at": "2026-02-19T02:46:14Z",
+    "updated_at": "2026-02-19T02:46:14Z",
+    "downloads": 6063
+  },
+  {
+    "package": "librechat-chart/librechat",
+    "version_id": 661619913,
+    "name": "sha256:7dd60101e52655d3de36a25deca978047f2fa0339461e398d5cf44dbc7164965",
+    "tags": [
+      "1.9.7"
+    ],
+    "created_at": "2026-01-28T22:50:22Z",
+    "updated_at": "2026-01-28T22:50:22Z",
+    "downloads": 60080
+  },
+  {
+    "package": "librechat-chart/librechat",
+    "version_id": 647293086,
+    "name": "sha256:82d0ea36a5097665fbea7fbe5ed8ad8e9afc69a06060889116368eb773f11bfd",
+    "tags": [
+      "1.9.6"
+    ],
+    "created_at": "2026-01-18T23:08:22Z",
+    "updated_at": "2026-01-18T23:08:22Z",
+    "downloads": 5158
+  },
+  {
+    "package": "librechat-chart/librechat",
+    "version_id": 647115112,
+    "name": "sha256:7dab9b6704adad8a3fa4aa92cfde843899ac856d25d8ed73b1bb502fcb3817f7",
+    "tags": [],
+    "created_at": "2026-01-18T17:16:39Z",
+    "updated_at": "2026-01-18T17:16:39Z",
+    "downloads": 82
+  },
+  {
+    "package": "librechat-chart/librechat",
+    "version_id": 646586701,
+    "name": "sha256:38b77cd19e5df245c8607efea617b828e7533fc8f274290e4871a37fa21937e1",
+    "tags": [],
+    "created_at": "2026-01-17T22:38:13Z",
+    "updated_at": "2026-01-17T22:38:13Z",
+    "downloads": 136
+  },
+  {
+    "package": "librechat-chart/librechat",
+    "version_id": 633576700,
+    "name": "sha256:2dd7033f2399578b5c2e04583fe98242da989b935572693ac050de10b7015639",
+    "tags": [
+      "1.9.5"
+    ],
+    "created_at": "2026-01-07T17:00:37Z",
+    "updated_at": "2026-01-07T17:00:37Z",
+    "downloads": 3495
+  },
+  {
+    "package": "librechat-chart/librechat",
+    "version_id": 608357675,
+    "name": "sha256:7a09ebfb20d44456fccd228699f9714e9812a77b3ceed60b90b41a24f38edec8",
+    "tags": [
+      "1.9.4"
+    ],
+    "created_at": "2025-12-11T19:55:25Z",
+    "updated_at": "2025-12-11T19:55:25Z",
+    "downloads": 10482
+  },
+  {
+    "package": "librechat-chart/librechat",
+    "version_id": 590514904,
+    "name": "sha256:d9981e4bf0f199aa3543dea63336e3991267ea51f8b30fb7dec95a79a2726a4a",
+    "tags": [
+      "1.9.3"
+    ],
+    "created_at": "2025-11-26T16:43:01Z",
+    "updated_at": "2025-11-26T16:43:01Z",
+    "downloads": 10277
+  },
+  {
+    "package": "librechat-chart/librechat",
+    "version_id": 561431114,
+    "name": "sha256:009bbc231bc80eb30aa72e84a6dfca19e2b3315788813c7b033e7378ad97af3f",
+    "tags": [
+      "1.9.2"
+    ],
+    "created_at": "2025-10-30T20:57:54Z",
+    "updated_at": "2025-10-30T20:57:54Z",
+    "downloads": 10231
+  },
+  {
+    "package": "librechat-chart/librechat",
+    "version_id": 532367756,
+    "name": "sha256:be34e4c4d09585333bf2b577425d870f0a9ea352165ccafa961bf398c1f02c28",
+    "tags": [
+      "1.9.1"
+    ],
+    "created_at": "2025-10-02T00:10:06Z",
+    "updated_at": "2025-10-02T00:10:06Z",
+    "downloads": 13096
+  },
+  {
+    "package": "librechat-chart/librechat",
+    "version_id": 514142679,
+    "name": "sha256:410f96aa5c31d7af6f8d1e322c1fa4dfe640cd27a000a5c3c33a64ff7527f7fc",
+    "tags": [
+      "1.9.0"
+    ],
+    "created_at": "2025-09-12T22:04:51Z",
+    "updated_at": "2025-09-12T22:04:51Z",
+    "downloads": 3484
+  }
+]
